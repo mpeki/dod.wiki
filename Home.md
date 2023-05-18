@@ -1,4 +1,4 @@
-# Welcome to the dod wiki!
+# Welcome to the Dragons & Demons (Drager & Dæmoner) wiki!
 
 DoD Rule Books (in Danish)
 
