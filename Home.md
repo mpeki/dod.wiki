@@ -15,3 +15,6 @@ DoD Rule Books (in Danish)
 * [Kropspoints Tabel for Træfområder](https://github.com/mpeki/dod/files/9604989/Kropspoints.Tabel.for.Traefomrader.pdf)
 * [Ny fejltændingstabel](https://github.com/mpeki/dod/files/9605006/Ny.fejltaendingstabel.pdf)
 * [FV tabel](https://github.com/mpeki/dod/files/11365180/FV-tabel.pdf)
+
+### More Resources
+* [Drager & Dæmoner - https://www.dubbekarl.dk/dod/](https://www.dubbekarl.dk/dod/)
