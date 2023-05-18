@@ -5,6 +5,9 @@ DoD Rule Books (in Danish)
 ## Official Rules
 * [Basic Rules (Grundreglerne)](https://github.com/mpeki/dod/files/9604852/Grundreglerne.pdf)
 * [Expert Rules (Regelbogen Expert)](https://github.com/mpeki/dod/files/9604930/Regelbogen-expert2.pdf)
+* [Magic - Expert Rules (Magibogen Expert)](https://github.com/mpeki/dod/files/11506809/9.-.Expert.-.Magibogen.v2.300.dpi.mono.pdf)
+
+
 
 ## Home Brewed Rules
 * [Alkymi](https://github.com/mpeki/dod/files/9604976/Alkymi.pdf)
