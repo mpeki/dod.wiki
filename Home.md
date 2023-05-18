@@ -1,15 +1,19 @@
-# Welcome to the Dragons & Demons (Drager & Dæmoner) wiki!
+# Welcome to the DoD wiki!
 
-DoD Rule Books (in Danish)
+## About Dragons & Demons
 
-## Official Rules
+Drakar och Demoner (Dragons and Demons) is a Swedish tabletop role-playing game (RPG) that has gained popularity since its first publication in 1982. It was created by Anders Blixt and Erik Granström and was initially released by Target Games. The game is set in a high fantasy world filled with magic, mythical creatures, and epic adventures.
+
+## Rules (in Danish)
+
+### Official Rules
 * [Basic Rules (Grundreglerne)](https://github.com/mpeki/dod/files/9604852/Grundreglerne.pdf)
 * [Expert Rules (Regelbogen Expert)](https://github.com/mpeki/dod/files/9604930/Regelbogen-expert2.pdf)
 * [Magic - Expert Rules (Magibogen Expert)](https://github.com/mpeki/dod/files/11506809/9.-.Expert.-.Magibogen.v2.300.dpi.mono.pdf)
 
 
 
-## Home Brewed Rules
+### Home Brewed Rules
 * [Alkymi](https://github.com/mpeki/dod/files/9604976/Alkymi.pdf)
 * [Skadebonus tabel](https://github.com/mpeki/dod/files/9604963/Skadebonus.tabel.doc.pdf)
 * [Kropspoints Tabel for Træfområder](https://github.com/mpeki/dod/files/9604989/Kropspoints.Tabel.for.Traefomrader.pdf)
