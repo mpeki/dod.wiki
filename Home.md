@@ -1,4 +1,6 @@
 # Welcome to the DoD wiki!
+The DoD Game - this game. Is based on the rules described below, but after many years of playing a lot of the rules have evolved.
+It is these evolved rules this game tries to capture.
 
 ## About Dragons & Demons
 
